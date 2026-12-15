@@ -1,0 +1,63 @@
+
+/* Main App Background */
+.stApp {
+    background-color: #0B1120;
+    color: #FFFFFF;
+}
+
+/* Main Heading */
+h1, h2, h3 {
+    color: #FFFFFF !important;
+    font-weight: 700;
+}
+
+/* Paragraph */
+p, label {
+    color: #D1D5DB !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+/* Buttons */
+.stButton button {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+/* Button Hover */
+.stButton button:hover {
+    background-color: #1D4ED8;
+    color: white;
+    border: none;
+}
+
+/* Input Fields */
+.stTextInput input {
+    background-color: #1F2937;
+    color: white;
+    border-radius: 8px;
+}
+
+/* File Uploader */
+[data-testid="stFileUploader"] {
+    background-color: #151F32;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* Success Messages */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Dividers */
+hr {
+    border-color: #374151;
+}
