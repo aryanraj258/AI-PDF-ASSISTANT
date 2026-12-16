@@ -1,53 +1,53 @@
 
-# AI PDF Learning Assistant 🤖
+# 🤖 AI PDF Learning Assistant
 
 An AI-powered PDF learning application built using Python, Streamlit and Google Gemini AI.
 
-## Features
+## 🚀 Live Demo
+[Open AI PDF Assistant](https://ai-pdf-assistant-tctpihpp8rzbynubgupwec.streamlit.app/)
 
-- Upload PDF documents
-- Extract text from PDF
-- Ask questions about PDF using AI
-- Generate MCQ quizzes automatically
-- Interactive quiz interface
-- Score and answer evaluation
-- Modern dark theme UI
+## ✨ Features
+- 📄 Upload PDF documents
+- 💬 Ask questions about PDF content
+- 🤖 AI-powered answers using Gemini
+- 📝 Automatic MCQ quiz generation
+- 🎯 Interactive quiz system
+- 🌙 Dark theme interface
 
-## Technologies Used
-
+## 🛠️ Technologies
 - Python
 - Streamlit
-- Google Gemini AI
+- Google Gemini API
 - PyPDF
-- HTML/CSS
+- CSS
 
-## Installation
+## ⚙️ Installation
 
-1. Clone this repository.
+Clone the repository:
 
-2. Install dependencies:
+```bash
+git clone https://github.com/aryanraj258/AI-PDF-ASSISTANT.git
+```
 
-   pip install -r requirements.txt
+Install dependencies:
 
-3. Create a .env file.
+```bash
+pip install -r requirements.txt
+```
 
-4. Add your Gemini API key:
+Create a `.env` file and add:
 
-   GEMINI_API_KEY=your_api_key_here
+```env
+GEMINI_API_KEY=your_api_key
+```
 
-5. Run the application:
+Run the application:
 
-   streamlit run app.py
+```bash
+streamlit run app.py
+```
 
-## Project Structure
-
-AI-PDF-Assistant/
-- app.py
-- quiz.py
-- assets/style.css
-- requirements.txt
-- .gitignore
-
-## Developer
-
+## 👨‍💻 Developer
 Aryan Raj
+
+BCA Student | Python | AI Projects
